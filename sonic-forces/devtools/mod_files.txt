@@ -26,6 +26,7 @@ add icons/components/state-machine.png
 add icons/components/texture.png
 add icons/components/transform.png
 add icons/components/ui.png
+add icons/reorderable.png
 add icons/resources/animation.png
 add icons/resources/atom-config.png
 add icons/resources/atom-playlist.png
